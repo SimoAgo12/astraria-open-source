@@ -12,6 +12,10 @@ Contenuto e licenze
 - lt/*.json.gz — regole di LanguageTool (grammar.xml, replace.txt, disambiguation.xml) convertite da
   Siderea nel formato di Astraria Sense. Licenza LGPL 2.1 o successiva, come LanguageTool.
   © Daniel Naber e i collaboratori di LanguageTool — https://github.com/languagetool-org/languagetool
+- lt/livelli.json — per ogni lingua, a quale livello va ogni categoria di regole di LanguageTool:
+  «proof» (Astraria Proof: ortografia, maiuscole, punteggiatura, tipografia) o «sense» (Astraria Sense:
+  grammatica, coerenza, stile). Fatto da Siderea con lo script lt_livelli.py dai grammar.xml di
+  LanguageTool (LGPL 2.1 o successiva).
 - diz/ — dizionari grammaticali (formato morfologik), inclusi SENZA MODIFICHE (in questo repository sono nei tre archivi dizionari-1/2/3.zip: estraili qui
   per ricreare la cartella diz/)
   Per ognuno: autori, licenza e dove si trovano i sorgenti (gli elenchi di parole da cui è costruito).
