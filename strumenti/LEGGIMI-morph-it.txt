@@ -1,0 +1,8 @@
+Astraria Sense — dati linguistici
+
+it.tsv.gz: forma, lemma ed etichetta morfologica delle parole italiane.
+Viene da Morph-it! 0.4.8 (Eros Zanchetta e Marco Baroni, Scuola di Lingue e Letterature,
+Traduzione e Interpretazione, Università di Bologna), distribuito con licenza
+Creative Commons Attribution-ShareAlike 2.0 oppure GNU LGPL, a scelta.
+Modifiche di Siderea: tolti i segni di punteggiatura, parole in minuscolo, aggiunte poche
+forme mancanti (aggiunte.tsv). Questo file resta sotto le stesse licenze.

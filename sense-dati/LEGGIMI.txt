@@ -1,0 +1,33 @@
+ASTRARIA SENSE — DATI (regole e dizionari)
+==========================================
+
+Questa cartella contiene i dati che Astraria Sense usa per controllare grammatica e stile.
+Sono file separati dal programma: chi vuole può sostituirli con versioni proprie (stessi nomi
+e stesso formato). Astraria li copia nel motore (WSL, /opt/aureon/sense-dati) quando cambiano.
+
+Contenuto e licenze
+- it.tsv.gz — Morph-it! 0.4.8 (Eros Zanchetta, Marco Baroni, Università di Bologna), con piccole
+  aggiunte di Siderea. Licenza CC BY-SA 2.0 oppure LGPL. Anche la versione modificata è distribuita
+  con la stessa licenza.
+- lt/*.json.gz — regole di LanguageTool (grammar.xml, replace.txt, disambiguation.xml) convertite da
+  Siderea nel formato di Astraria Sense. Licenza LGPL 2.1 o successiva, come LanguageTool.
+  © Daniel Naber e i collaboratori di LanguageTool — https://github.com/languagetool-org/languagetool
+- diz/ — dizionari grammaticali (in questo repository sono nei tre archivi dizionari-1/2/3.zip: estraili qui
+  per ricreare la cartella diz/) (formato morfologik), inclusi senza modifiche:
+  english*      english-pos-dict 0.6 (LanguageTool) — LGPL 2.1
+  german*       german-pos-dict (Morphy, korrekturen.de, LanguageTool) — CC BY-SA 4.0
+  french*       french-pos-dict 0.7 (lessico di Grammalecte, Olivier R.) — MPL 2.0
+  portuguese*   portuguese-pos-dict (LanguageTool) — LGPL
+  dutch*        dutch-pos-dict (LanguageTool) — LGPL 2.1
+  spanish*      spanish-pos-dict 2.5 (Softcatalà) — LGPL 2.1
+  catalan*      catalan-pos-dict 3.4 (Softcatalà) — LGPL 2.1 (oppure GPL 2.0)
+  russian*      dizionario russo di LanguageTool (dati AOT) — LGPL
+  ukrainian*    morfologik-ukrainian-lt 6.8.7 (dict_uk, brown-uk) — LGPL
+  polish*       Morfologik / PoliMorf 2.0 (© 2013 Marcin Miłkowski) — BSD 2-Clause
+  romanian*, swedish*, danish*, slovak* — dizionari di LanguageTool — LGPL 2.1
+
+I testi completi delle licenze sono nel file «Licenze di terze parti.txt» di Astraria e nella
+pagina Impostazioni → Licenze e crediti. I sorgenti delle parti modificate o convertite (e lo
+script di conversione) sono pubblicati da Siderea: vedi la pagina Licenze e crediti.
+
+Astraria Sense (il programma) e le regole scritte da Siderea sono © 2026 Siderea · SimoAgo12.
