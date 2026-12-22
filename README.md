@@ -10,7 +10,7 @@ scritte da Siderea, marchi e loghi) non è open source e non è incluso qui.
 |---|---|---|
 | `sense-dati/lt/` | Regole di [LanguageTool](https://github.com/languagetool-org/languagetool) (grammar.xml, replace.txt, disambiguation.xml) convertite nel formato di Astraria Sense | LGPL 2.1 o successiva |
 | `sense-dati/it.tsv.gz` | Dizionario italiano [Morph-it!](https://docs.sslmit.unibo.it/doku.php?id=resources:morph-it) 0.4.8 con le aggiunte di Siderea (`strumenti/aggiunte.tsv`) | CC BY-SA 2.0 oppure LGPL |
-| `sense-dati/dizionari-1.zip`, `-2.zip`, `-3.zip` | Dizionari grammaticali (formato morfologik), **non modificati**, raccolti in tre archivi per stare nei limiti di GitHub: estratti insieme ricreano la cartella `sense-dati/diz/` — vedi `sense-dati/LEGGIMI.txt` per autori e licenze di ciascuno | LGPL, CC BY-SA 4.0 (tedesco), MPL 2.0 (francese), BSD-2 (polacco) |
+| `sense-dati/dizionari-1.zip`, `-2.zip`, `-3.zip` | Dizionari grammaticali (formato morfologik), **non modificati**, raccolti in tre archivi per stare nei limiti di GitHub: estratti insieme ricreano la cartella `sense-dati/diz/` — vedi `sense-dati/LEGGIMI.txt` per autori e licenze di ciascuno | LGPL; tedesco CC BY-SA 4.0; francese CC BY-SA 4.0 (dal lessico di Grammalecte, MPL 2.0); polacco BSD-2. Per ognuno, l'indirizzo dei sorgenti è in `sense-dati/LEGGIMI.txt` |
 | `strumenti/` | Lo script che converte le regole di LanguageTool (`lt_regole.py`), quello che le prova (`lt_prove.sh`) e l'elenco delle regole escluse dopo le prove (`escluse.txt`) | come i dati che producono (LGPL) |
 | `motore/` | Il kit con cui è costruita l'immagine del motore di Astraria (Collabora Online / LibreOffice Technology), con le modifiche di Siderea | MPL 2.0 (le modifiche); i file in `motore/marchio/` sono marchi di Siderea e **non** sono concessi in licenza |
 | `licenze/` | I testi delle licenze | — |
@@ -23,6 +23,12 @@ scritte da Siderea, marchi e loghi) non è open source e non è incluso qui.
 
 Per rigenerare le regole: clonare LanguageTool in `lt/repo` e lanciare `strumenti/lt_regole.py`
 (Python 3 con lxml). Il formato prodotto è JSON compresso: `{regole, sost, sost_cs, dis}`.
+
+## Regole scritte da Siderea
+
+Le regole che Astraria Sense ha nel codice (italiano, inglese e quelle comuni a tutte le lingue) sono scritte da
+zero da Siderea: nessun codice, elenco o messaggio è copiato o tradotto da LanguageTool. Non fanno parte di
+questo repository.
 
 ## Sostituire i dati
 

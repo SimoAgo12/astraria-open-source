@@ -12,19 +12,39 @@ Contenuto e licenze
 - lt/*.json.gz — regole di LanguageTool (grammar.xml, replace.txt, disambiguation.xml) convertite da
   Siderea nel formato di Astraria Sense. Licenza LGPL 2.1 o successiva, come LanguageTool.
   © Daniel Naber e i collaboratori di LanguageTool — https://github.com/languagetool-org/languagetool
-- diz/ — dizionari grammaticali (in questo repository sono nei tre archivi dizionari-1/2/3.zip: estraili qui
-  per ricreare la cartella diz/) (formato morfologik), inclusi senza modifiche:
-  english*      english-pos-dict 0.6 (LanguageTool) — LGPL 2.1
-  german*       german-pos-dict (Morphy, korrekturen.de, LanguageTool) — CC BY-SA 4.0
-  french*       french-pos-dict 0.7 (lessico di Grammalecte, Olivier R.) — MPL 2.0
-  portuguese*   portuguese-pos-dict (LanguageTool) — LGPL
-  dutch*        dutch-pos-dict (LanguageTool) — LGPL 2.1
-  spanish*      spanish-pos-dict 2.5 (Softcatalà) — LGPL 2.1
-  catalan*      catalan-pos-dict 3.4 (Softcatalà) — LGPL 2.1 (oppure GPL 2.0)
-  russian*      dizionario russo di LanguageTool (dati AOT) — LGPL
-  ukrainian*    morfologik-ukrainian-lt 6.8.7 (dict_uk, brown-uk) — LGPL
-  polish*       Morfologik / PoliMorf 2.0 (© 2013 Marcin Miłkowski) — BSD 2-Clause
-  romanian*, swedish*, danish*, slovak* — dizionari di LanguageTool — LGPL 2.1
+- diz/ — dizionari grammaticali (formato morfologik), inclusi SENZA MODIFICHE (in questo repository sono nei tre archivi dizionari-1/2/3.zip: estraili qui
+  per ricreare la cartella diz/)
+  Per ognuno: autori, licenza e dove si trovano i sorgenti (gli elenchi di parole da cui è costruito).
+
+  english*     english-pos-dict 0.6 — © Daniel Naber, Marcin Miłkowski e collaboratori di LanguageTool
+               LGPL 2.1 — sorgenti: https://github.com/languagetool-org/english-pos-dict (cartella src-dict)
+  german*      german-pos-dict 1.2.4 — dati di Morphy (Wolfgang Lezius), estesi da korrekturen.de e LanguageTool
+               CC BY-SA 4.0 — sorgenti: https://github.com/languagetool-org/german-pos-dict
+  french*      french-pos-dict 0.7 — © collaboratori di LanguageTool (Jaume Ortolà)
+               CC BY-SA 4.0 (licenza del pacchetto); costruito dal lessico di Grammalecte © Olivier R., MPL 2.0
+               sorgenti: https://github.com/languagetool-org/french-pos-dict e https://grammalecte.net
+  portuguese*  portuguese-pos-dict — © collaboratori di LanguageTool
+               LGPL 2.1 — sorgenti: https://github.com/languagetool-org/portuguese-pos-dict
+  dutch*       dutch-pos-dict — © collaboratori di LanguageTool
+               LGPL 2.1 — sorgenti: https://github.com/languagetool-org/dutch-pos-dict
+  spanish*     spanish-pos-dict 2.5 — © Jaume Ortolà e collaboratori
+               LGPL 2.1 — sorgenti: https://github.com/jaumeortola/spanish-dict-tools
+  catalan*     catalan-pos-dict 3.4 — © Softcatalà, Jaume Ortolà e collaboratori
+               LGPL 2.1 (oppure GPL 2.0; Astraria usa la LGPL) — sorgenti: https://github.com/Softcatala/catalan-dict-tools
+  ukrainian*   morfologik-ukrainian-lt 6.8.7 — © Andriy Rysin e progetto dict_uk (brown-uk)
+               LGPL 2.1 o successiva — sorgenti: https://github.com/brown-uk/dict_uk
+  russian*     dati AOT (www.aot.ru, file morphs.mrd), convertiti da Yakov Reztsov per LanguageTool
+               LGPL — sorgenti: https://github.com/sokirko74/aot
+               file usati: https://github.com/languagetool-org/languagetool/tree/2eb40f4d7262fdd6b481a390bb190964436a7e39/languagetool-language-modules/ru/src/main/resources/org/languagetool/resource/ru
+  polish*      Morfologik 2.0 PoliMorf — © 2013 Marcin Miłkowski
+               BSD 2-Clause — sorgenti: https://github.com/morfologik/polimorfologik
+  romanian*    © Ionuț Păduraru (archeus.ro) — LGPL
+  swedish*     DSSO, © Göran Andersson e collaboratori (dsso.se) — LGPL 2.1 o successiva
+  danish*      Stavekontrolden © 2012 Foreningen for frit tilgængelige sprogværktøjer (stavekontrolden.dk)
+               GPL 2.0 / LGPL 2.1 / MPL 1.1 — Astraria usa la LGPL 2.1
+  slovak*      © Zdenko Podobný, dati del Slovenský národný korpus — LGPL
+               file usati (rumeno, svedese, danese, slovacco):
+               https://github.com/languagetool-org/languagetool/tree/2eb40f4d7262fdd6b481a390bb190964436a7e39/languagetool-language-modules/<ro|sv|da|sk>/src/main/resources/org/languagetool/resource/<ro|sv|da|sk>
 
 I testi completi delle licenze sono nel file «Licenze di terze parti.txt» di Astraria e nella
 pagina Impostazioni → Licenze e crediti. I sorgenti delle parti modificate o convertite (e lo
